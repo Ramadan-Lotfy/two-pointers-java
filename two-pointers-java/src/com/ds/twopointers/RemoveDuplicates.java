@@ -1,4 +1,4 @@
-package twopointers;
+package com.ds.twopointers;
 
 /**
  * Remove Duplicates from Sorted Array  (LeetCode #26)

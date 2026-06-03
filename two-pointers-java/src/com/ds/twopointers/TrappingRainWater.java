@@ -1,4 +1,4 @@
-package twopointers;
+package com.ds.twopointers;
 
 /**
  * Trapping Rain Water  (LeetCode #42)

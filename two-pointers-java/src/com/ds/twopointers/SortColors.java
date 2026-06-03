@@ -1,4 +1,4 @@
-package twopointers;
+package com.ds.twopointers;
 
 import java.util.Arrays;
 

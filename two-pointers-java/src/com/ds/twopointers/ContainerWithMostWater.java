@@ -1,4 +1,4 @@
-package twopointers;
+package com.ds.twopointers;
 
 /**
  * Container With Most Water  (LeetCode #11)

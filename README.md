@@ -141,7 +141,7 @@ public void twoLists(int[] a, int[] b) {
 
 ### 1. Two Sum II — Sorted Array
 
-**File:** [`src/twopointers/TwoSumSorted.java`](src/twopointers/TwoSumSorted.java)
+**File:** [`src/com.dsa.twopointers/TwoSumSorted.java`](two-pointers-java/src/com/ds/twopointers/TwoSumSorted.java)
 **LeetCode:** [#167](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)
 **Pattern:** Converging
 **Difficulty:** Medium
@@ -162,7 +162,7 @@ L=2, R=7   sum=9  == 9 → return [1, 2] ✓
 
 ### 2. Valid Palindrome
 
-**File:** [`src/twopointers/ValidPalindrome.java`](src/twopointers/ValidPalindrome.java)
+**File:** [`src/com.dsa.twopointers/ValidPalindrome.java`](two-pointers-java/src/com/ds/twopointers/ValidPalindrome.java)
 **LeetCode:** [#125](https://leetcode.com/problems/valid-palindrome/)
 **Pattern:** Converging (with character skipping)
 **Difficulty:** Easy
@@ -185,7 +185,7 @@ Key detail: skip non-alphanumeric characters at both pointers before comparing.
 
 ### 3. Three Sum
 
-**File:** [`src/twopointers/ThreeSum.java`](src/twopointers/ThreeSum.java)
+**File:** [`src/com.dsa.twopointers/ThreeSum.java`](two-pointers-java/src/com/ds/twopointers/ThreeSum.java)
 **LeetCode:** [#15](https://leetcode.com/problems/3sum/)
 **Pattern:** Sort + fix one + converging two pointers
 **Difficulty:** Medium
@@ -210,7 +210,7 @@ Critical: skip duplicate values at all three pointers to avoid duplicate triplet
 
 ### 4. Container With Most Water
 
-**File:** [`src/twopointers/ContainerWithMostWater.java`](src/twopointers/ContainerWithMostWater.java)
+**File:** [`src/com.dsa.twopointers/ContainerWithMostWater.java`](two-pointers-java/src/com/ds/twopointers/ContainerWithMostWater.java)
 **LeetCode:** [#11](https://leetcode.com/problems/container-with-most-water/)
 **Pattern:** Converging
 **Difficulty:** Medium
@@ -233,7 +233,7 @@ Always move the pointer with the SMALLER height:
 
 ### 5. Remove Duplicates from Sorted Array
 
-**File:** [`src/twopointers/RemoveDuplicates.java`](src/twopointers/RemoveDuplicates.java)
+**File:** [`src/com.dsa.twopointers/RemoveDuplicates.java`](two-pointers-java/src/com/ds/twopointers/RemoveDuplicates.java)
 **LeetCode:** [#26](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)
 **Pattern:** Same direction (slow & fast)
 **Difficulty:** Easy
@@ -255,7 +255,7 @@ Result: [0, 1, 2, 3, 4, ...]  k=5
 
 ### 6. Merge Sorted Array
 
-**File:** [`src/twopointers/MergeSortedArrays.java`](src/twopointers/MergeSortedArrays.java)
+**File:** [`src/com.dsa.twopointers/MergeSortedArrays.java`](two-pointers-java/src/com/ds/twopointers/MergeSortedArrays.java)
 **LeetCode:** [#88](https://leetcode.com/problems/merge-sorted-array/)
 **Pattern:** Two lists — pointers from the END
 **Difficulty:** Easy
@@ -281,7 +281,7 @@ Fill from the RIGHT to avoid overwriting unprocessed elements:
 
 ### 7. Trapping Rain Water
 
-**File:** [`src/twopointers/TrappingRainWater.java`](src/twopointers/TrappingRainWater.java)
+**File:** [`src/com.dsa.twopointers/TrappingRainWater.java`](two-pointers-java/src/com/ds/twopointers/TrappingRainWater.java)
 **LeetCode:** [#42](https://leetcode.com/problems/trapping-rain-water/)
 **Pattern:** Converging with prefix max tracking
 **Difficulty:** Hard
@@ -304,7 +304,7 @@ Process whichever side has the smaller max:
 
 ### 8. Sort Colors (Dutch National Flag)
 
-**File:** [`src/twopointers/SortColors.java`](src/twopointers/SortColors.java)
+**File:** [`src/com.dsa.twopointers/SortColors.java`](two-pointers-java/src/com/ds/twopointers/SortColors.java)
 **LeetCode:** [#75](https://leetcode.com/problems/sort-colors/)
 **Pattern:** Three pointers (extension of two pointers)
 **Difficulty:** Medium
@@ -367,17 +367,17 @@ Each file has a `main` method with test cases. To run any file:
 
 ```bash
 # Compile all
-javac -d out src/twopointers/*.java
+javac -d out src/com.dsa.twopointers/*.java
 
 # Run individual class
-java -cp out twopointers.TwoSumSorted
-java -cp out twopointers.ValidPalindrome
-java -cp out twopointers.ThreeSum
-java -cp out twopointers.ContainerWithMostWater
-java -cp out twopointers.RemoveDuplicates
-java -cp out twopointers.MergeSortedArrays
-java -cp out twopointers.TrappingRainWater
-java -cp out twopointers.SortColors
+java -cp out com.ds.twopointers.TwoSumSorted
+java -cp out com.ds.twopointers.ValidPalindrome
+java -cp out com.ds.twopointers.ThreeSum
+java -cp out com.ds.twopointers.ContainerWithMostWater
+java -cp out com.ds.twopointers.RemoveDuplicates
+java -cp out com.ds.twopointers.MergeSortedArrays
+java -cp out com.ds.twopointers.TrappingRainWater
+java -cp out com.ds.twopointers.SortColors
 ```
 
 Or open in IntelliJ IDEA / VS Code and run each file directly.

@@ -1,4 +1,4 @@
-package twopointers;
+package com.ds.twopointers;
 
 /**
  * Valid Palindrome  (LeetCode #125)
